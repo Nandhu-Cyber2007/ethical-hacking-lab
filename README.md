@@ -1,6 +1,6 @@
 # Legal Scope and Isolated Lab
 
-**Author:** Nandhu  
+**Author:** Nandhini Devi D
 **Course task:** Ethical Hacking, Task 2: Legal Scope and Isolated Lab  
 **Date:** 20 December 2026
 
@@ -44,14 +44,14 @@ flowchart LR
 | # | Check | Evidence file |
 |---|---|---|
 | 1 | `docker ps` shows `127.0.0.1:3000->3000/tcp` | `screenshots/01-docker-ps.png` |
-| 2 | Juice Shop opens at `http://127.0.0.1:3000` | `screenshots/02-juice-shop-home.png` |
-| 3 | The same app does NOT open from my phone using my laptop's Wi-Fi IP (`192.168.29.219:3000`) | `screenshots/03-phone-cannot-open.png` |
+| 2 | Juice Shop opens at `http://127.0.0.1:3000` | `screenshots/02-juice-shop-home.pn.png` |
+| 3 | The same app does NOT open from my phone using my laptop's Wi-Fi IP (`192.168.29.219:3000`) | `screenshots/03-phone-cannot-open.png.jpeg` |
 
 My laptop also has a VPN adapter. The lab port is bound to `127.0.0.1` only, so it is not exposed through the VPN either.
 
 ![docker ps](screenshots/01-docker-ps.png)
-![Juice Shop home](screenshots/02-juice-shop-home.png)
-![Phone cannot open](screenshots/03-phone-cannot-open.png)
+![Juice Shop home](screenshots/02-juice-shop-home.pn.png)
+![Phone cannot open](screenshots/03-phone-cannot-open.png.jpeg)
 
 ## 5. Rules of Engagement
 
@@ -94,9 +94,9 @@ Findings later use this order: scope, methodology, finding title, affected compo
 
 ## 6. Signed statement
 
-I, **Nandhu**, confirm that the only system I will test is the OWASP Juice Shop instance that I installed and own on my own computer, reachable only at `127.0.0.1:3000`. I will not test any system I do not own or control, and I will follow the rules above.
+I, **Nandhini Devi D**, confirm that the only system I will test is the OWASP Juice Shop instance that I installed and own on my own computer, reachable only at `127.0.0.1:3000`. I will not test any system I do not own or control, and I will follow the rules above.
 
-**Signature:** Nandhu  
+**Signature:** Nandhini Devi D  
 **Date:** 20 December 2026
 
 ## 7. Reference
